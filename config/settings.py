@@ -1,0 +1,19 @@
+HOST = "127.0.0.1"
+PORT = 8765
+
+CAMERA_INDEX = 0
+MARGIN = 0.15          # unused camera border, so screen edges are easy to reach
+PINCH_ON = 0.35        # thumb-index distance / palm size
+PINCH_OFF = 0.45
+DEBOUNCE = 0.08        # seconds before a new gesture counts
+RELEASE_DELAY = 0.12   # seconds before a pinch is released
+DRAG_DEADZONE = 0.02   # hand travel before a pinch becomes a drag
+SCROLL_DEADZONE = 0.015
+SCROLL_SPEED = 3000    # wheel units per frame height of hand travel
+SWIPE_DISTANCE = 0.12  # fraction of frame height
+SWIPE_WINDOW = 0.7
+SWIPE_SETTLE = 0.2     # steady time needed before a swipe
+SWIPE_STILL = 0.03     # movement allowed while steadying
+SWIPE_GRACE = 0.35     # tolerated gap in V detection
+SWIPE_COOLDOWN = 1.0
+TWO_HAND_HOLD = 0.5

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GestureNav</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header><h1>GestureNav</h1><span id="state" role="status">Offline</span></header>
+  <section>
+    <button id="toggle">Connect</button>
+    <p id="message" aria-live="polite">Start controller.py, then connect.</p>
+  </section>
+  <section>
+    <h2>Navigate</h2>
+    <div class="row"><button id="back">Back</button><button id="forward">Forward</button></div>
+    <p>Last gesture command: <strong id="last">none</strong></p>
+    <p id="result" aria-live="polite"></p>
+  </section>
+  <section>
+    <h2>Gestures</h2>
+    <dl>
+      <dt>Point</dt><dd>Move pointer</dd>
+      <dt>Pinch</dt><dd>Hold left button; move to drag</dd>
+      <dt>Open palm</dt><dd>Scroll</dd>
+      <dt>Victory, swipe up</dt><dd>Forward</dd>
+      <dt>Victory, swipe down</dt><dd>Back</dd>
+      <dt>Two fists</dt><dd>Pause</dd>
+      <dt>Two thumbs up</dt><dd>Resume</dd>
+    </dl>
+  </section>
+  <footer>Webcam frames are processed on this computer by the Python controller. The extension receives only navigation commands.</footer>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

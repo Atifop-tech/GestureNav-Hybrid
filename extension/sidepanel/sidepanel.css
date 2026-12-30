@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font: 14px/1.5 "Segoe UI", sans-serif; }
+body { margin: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 20px; } h2 { font-size: 15px; }
+section { border-top: 1px solid #8886; padding: 12px 0; }
+button { font: inherit; padding: 8px 14px; cursor: pointer; }
+button:focus-visible { outline: 3px solid #2b7de9; outline-offset: 2px; }
+.row { display: flex; gap: 8px; } .row button { flex: 1; }
+#state::before { content: "○ "; }
+#state.online::before { content: "● "; color: #1a9b50; }
+dt { font-weight: 600; } dd { margin: 0 0 6px; }
+footer { font-size: 12px; opacity: .8; }

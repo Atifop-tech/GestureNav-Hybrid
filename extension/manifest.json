@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "GestureNav Hybrid",
+  "version": "0.1.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open GestureNav" },
+  "side_panel": { "default_path": "sidepanel/sidepanel.html" }
+}
