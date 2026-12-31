@@ -31,6 +31,9 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
+      - name: Download MediaPipe model
+        run: python download_model.py
+
       - name: Build single-file executable
         shell: pwsh
         run: |
